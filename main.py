@@ -1,16 +1,17 @@
 import os
 
-TEXT = """Black Opium-inspired perfume, 30.0 g (15% concentrate)
+TEXT = """Black Opium-inspired perfume, 30.0 g (gentle beginner strength, ~2.7%)
 
-Weigh on a 0.1 g scale: concentrate 4.5 g + perfumer's alcohol 25.5 g = 30.0 g. Dilutions are in perfumer's alcohol; use as listed, not neat—black coffee/patchouli are strong.
-Base: vanilla absolute 10% 0.9 g; black coffee absolute 10% 0.6 g; patchouli oil 10% 0.5 g; cedarwood oil 0.8 g.
-Heart: jasmine absolute 10% 0.6 g; orange blossom absolute 10% 0.5 g.
-Top: pear accord (ethyl 2,4-decadienoate) 1% 0.4 g; pink pepper oil 0.2 g.
+Weigh on a 0.1 g scale. Strong materials are 10% dilutions in perfumer's alcohol (pear 1%); never use neat.
+Base: vanilla absolute 10% 2.4 g; black coffee absolute 10% 2.1 g; patchouli oil 10% 0.6 g; cedarwood oil 10% 0.5 g.
+Heart: jasmine absolute 10% 1.2 g; orange blossom absolute 10% 1.0 g.
+Top: pear accord 1% 0.4 g; pink pepper oil 10% 0.2 g.
+Perfumer's alcohol 21.6 g. Total: 8.4 + 21.6 = 30.0 g.
 
 Steps: 1) Base into a glass bottle; swirl 1 minute. 2) Add heart; swirl. 3) Add top, then alcohol. Cap, shake 30 seconds; label date/ingredients.
 Maceration: cool, dark place 2 weeks, shaking every 2 days.
 Safety: patch-test one drop inside elbow, wait 24 hours; stop if redness, itching or burning. Avoid broken skin, eyes, mouth. Flammable: keep from heat/flame, children, pets.
-Fix: if coffee/patchouli dominates, add 0.2 g vanilla dilution + 0.1 g orange blossom dilution; rest 3 days."""
+Fix: if coffee dominates, add 0.3 g vanilla 10% + 0.1 g orange blossom 10%; rest 3 days."""
 
 
 def main():
